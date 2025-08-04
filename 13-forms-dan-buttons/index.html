@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Form dan Button</title>
+  </head>
+  <body>
+    <button>Press me</button>
+
+    <form action="./submit_page" method="post">
+      <h2>Subscribe to our newsletter</h2>
+      <p>
+        <label for="name">Name (required):</label>
+        <input
+          type="text"
+          name="name"
+          id="name"
+          value="Bob"
+          required
+          disabled
+        />
+      </p>
+      <p>
+        <label for="email">Email (required):</label>
+        <input type="email" name="email" id="email" required />
+      </p>
+      <!-- <p>
+        <input type="color" name="color" id="color" required />
+      </p>
+      <p>
+        <input type="radio" name="color" id="color" required />
+      </p> -->
+      <input type="radio" name="hotel" value="economy" checked />
+      <label>Economy</label>
+      <input type="checkbox" id="yoga" name="yoga" />
+      <label for="yoga">Yoga (+$10)</label>
+      <br />
+      <label for="transport">How are you getting here:</label>
+      <select name="transport" id="transport">
+        <option value="">--Please choose an option--</option>
+        <option value="plane">Plane</option>
+        <option value="bike">Bike</option>
+      </select>
+      <br />
+      <label for="comments">Any other comments:</label>
+      <textarea id="comments" name="comments" rows="5" cols="33"></textarea>
+      <p>
+        <!-- <input type="submit" /> -->
+        <button type="">Sign me up!</button>
+      </p>
+    </form>
+
+    <script>
+      const btn = document.querySelector("button");
+      btn.addEventListener("click", () => {
+        btn.textContent = "YOU CLICKED ME!! ❤️";
+        setTimeout(() => {
+          btn.textContent = "Press me";
+        }, 1000);
+      });
+    </script>
+  </body>
+</html>

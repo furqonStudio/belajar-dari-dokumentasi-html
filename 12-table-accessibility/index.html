@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>table accessibility</title>
+  </head>
+  <body>
+    <table border="">
+      <caption>
+        Dinosaurs in the Jurassic period
+      </caption>
+      <thead>
+        <tr>
+          <th scope="col">Breed</th>
+          <th>Jack Russell</th>
+          <th>Poodle</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td colspan="2">Hi, I'm your first cell.</td>
+          <td>I'm your third cell.</td>
+        </tr>
+        <tr>
+          <td colspan="2">Hi, I'm your first cell.</td>
+          <td rowspan="2">I'm your third cell.</td>
+        </tr>
+      </tbody>
+      <tfoot>
+        <tr>
+          <td>Hi, I'm your first cell.</td>
+        </tr>
+      </tfoot>
+    </table>
+
+    <table border="">
+      <caption>
+        Nilai Siswa
+      </caption>
+      <thead>
+        <tr>
+          <th scope="col">Nama</th>
+          <th scope="col">Matematika</th>
+          <th scope="col">Bahasa</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th scope="row">Andi</th>
+          <td>80</td>
+          <td>85</td>
+        </tr>
+        <tr>
+          <th scope="row">Budi</th>
+          <td>90</td>
+          <td>88</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <table>
+      <thead>
+        <tr>
+          <th></th>
+          <th></th>
+          <th id="clothes" colspan="3">Clothes</th>
+        </tr>
+        <tr>
+          <th></th>
+          <th></th>
+          <th id="trousers" headers="clothes">Trousers</th>
+          <th id="skirts" headers="clothes">Skirts</th>
+          <th id="dresses" headers="clothes">Dresses</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th id="belgium" rowspan="2">Belgium</th>
+          <th id="antwerp" headers="belgium">Antwerp</th>
+          <td headers="belgium antwerp clothes trousers">56</td>
+          <td headers="belgium antwerp clothes skirts">22</td>
+          <td headers="belgium antwerp clothes dresses">43</td>
+        </tr>
+        <tr>
+          <th id="ghent" headers="belgium">Ghent</th>
+          <td headers="belgium ghent clothes trousers">41</td>
+          <td headers="belgium ghent clothes skirts">17</td>
+          <td headers="belgium ghent clothes dresses">35</td>
+        </tr>
+      </tbody>
+    </table>
+  </body>
+</html>
